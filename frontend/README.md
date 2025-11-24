@@ -184,11 +184,3 @@ Set `VITE_API_URL` to your production backend URL.
 3. Make changes
 4. Test thoroughly
 5. Submit pull request
-
-## 📄 License
-
-MIT
-
-## 👨‍💻 Author
-
-Your Name

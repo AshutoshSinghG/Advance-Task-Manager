@@ -47,11 +47,6 @@ node seed.js
 - **Admin**: admin@example.com / admin123
 - **User**: user@example.com / user123
 
-## 📸 Screenshots
-
-![Dashboard]
-(Add screenshots here)
-
 ## 🏗️ Architecture
 
 ```
@@ -230,26 +225,4 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername]
-- Email: your.email@example.com
-
-## 🙏 Acknowledgments
-
-- MongoDB for the excellent database
-- Redis for caching capabilities
-- The React and Express communities
-
-## 📞 Support
-
-For support, please email support@taskmanager.com or open an issue in the repository.
-
 ---
-
-Made with ❤️ for modern web development

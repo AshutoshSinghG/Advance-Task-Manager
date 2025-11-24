@@ -213,14 +213,4 @@ CORS_ORIGIN=https://your-frontend-domain.com
 4. Write tests
 5. Submit pull request
 
-## 📄 License
-
-MIT
-
-## 👨‍💻 Author
-
-Your Name
-
-## 📞 Support
-
-For support, email support@taskmanager.com
+----
